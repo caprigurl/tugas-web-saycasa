@@ -1,0 +1,22 @@
+WEBSITE SayCASA!
+
+MEMBUKA
+1. Ekstrak (unzip) seluruh isi ZIP.
+2. Klik dua kali index.html. Jangan pindahkan index.html tanpa folder assets.
+
+MENGUBAH ISI
+- Teks     : index.html
+- Warna    : assets/css/style.css (bagian :root)
+- WhatsApp : assets/js/main.js, isi const WHATSAPP = "62812xxxxxxx";
+- Foto     : ganti file di assets/img dengan nama yang sama.
+
+ONLINE
+Unggah seluruh folder ke layanan hosting statis (misalnya Netlify atau GitHub Pages).
+
+SEBELUM DIPUBLIKASIKAN, MOHON CEK
+- Akun Instagram @say.casa (diambil dari poster).
+- Deskripsi produk dan klaim "Bahan premium".
+- Harga belum dicantumkan karena tidak ada di brief.
+- Foto produk diambil dari poster; ganti dengan foto asli resolusi tinggi bila ada.
+
+Font: Lora dan Kalam (lisensi ada di assets/fonts).
